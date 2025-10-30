@@ -1,0 +1,12 @@
+[
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 1", "number": "ABCG-d-001", "assembly_batch": 3, "construction_group": 3, "weight": 100, "distributed_weight": 40}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 2", "number": "ABCG-d-002", "assembly_batch": 3, "construction_group": 3, "weight": 150, "distributed_weight": 150}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 3", "number": "ABCG-d-003", "assembly_batch": 3, "construction_group": 3, "weight": 80, "distributed_weight": 20}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 4", "number": "ABCG-d-004", "assembly_batch": 3, "construction_group": 3, "weight": 200, "distributed_weight": 120}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 5", "number": "ABCG-d-005", "assembly_batch": 5, "construction_group": 5, "weight": 130, "distributed_weight": 0}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 6", "number": "ABCG-d-006", "assembly_batch": 5, "construction_group": 5, "weight": 100, "distributed_weight": 40}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 7", "number": "ABCG-d-007", "assembly_batch": 5, "construction_group": 5, "weight": 150, "distributed_weight": 150}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 8", "number": "ABCG-d-008", "assembly_batch": 5, "construction_group": 5, "weight": 80, "distributed_weight": 20}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 9", "number": "ABCG-d-009", "assembly_batch": 5, "construction_group": 5, "weight": 200, "distributed_weight": 120}},
+  {"model": "plan.assemblybatchconstructiongroup", "fields": {"name": "Duplicate 10", "number": "ABCG-d-010", "assembly_batch": 7, "construction_group": 7, "weight": 130, "distributed_weight": 0}}
+]
