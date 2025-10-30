@@ -8,4 +8,5 @@ dependencies = [
     "django==5.2.7",
     "django-environ==0.12.0",
     "psycopg2-binary==2.9.11",
+    "whitenoise==6.11.0",
 ]

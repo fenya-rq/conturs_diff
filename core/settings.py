@@ -33,12 +33,6 @@ DJANGO_SUPERUSER_USERNAME = env('DJANGO_SUPERUSER_USERNAME')
 DJANGO_SUPERUSER_EMAIL = env('DJANGO_SUPERUSER_EMAIL')
 DJANGO_SUPERUSER_PASSWORD = env('DJANGO_SUPERUSER_PASSWORD')
 
-PGUSER = env('PGUSER')
-PGDATABASE = env('PGDATABASE')
-POSTGRES_PASSWORD = env('POSTGRES_PASSWORD')
-PG_HOST = env('PG_HOST')
-PG_PORT = env('PG_PORT')
-
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -52,6 +46,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -118,6 +113,8 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_URL = 'static/'
+
+STATIC_ROOT = BASE_DIR / 'static'
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field

@@ -175,3 +175,6 @@ marimo/_lsp/
 __marimo__/
 
 /ex.py
+
+# === user paths ===
+static/
