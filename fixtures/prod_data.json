@@ -1,0 +1,1043 @@
+[
+  {
+    "model": "plan.investproject",
+    "fields": {
+      "name": "Инвестпроект PROD-1",
+      "number": "IP-PROD-001",
+      "shortname": "IPP-1",
+      "weight": 1627
+    }
+  },
+  {
+    "model": "plan.investproject",
+    "fields": {
+      "name": "Инвестпроект PROD-2",
+      "number": "IP-PROD-002",
+      "shortname": "IPP-2",
+      "weight": 1846
+    }
+  },
+  {
+    "model": "plan.investproject",
+    "fields": {
+      "name": "Инвестпроект PROD-3",
+      "number": "IP-PROD-003",
+      "shortname": "IPP-3",
+      "weight": 2081
+    }
+  },
+  {
+    "model": "plan.investproject",
+    "fields": {
+      "name": "Инвестпроект PROD-4",
+      "number": "IP-PROD-004",
+      "shortname": "IPP-4",
+      "weight": 2248
+    }
+  },
+  {
+    "model": "plan.investproject",
+    "fields": {
+      "name": "Инвестпроект PROD-5",
+      "number": "IP-PROD-005",
+      "shortname": "IPP-5",
+      "weight": 2152
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-1",
+      "number": "CO-PROD-001",
+      "address": "г. Москва, ул. Производственная, д.1",
+      "invest_project": 2,
+      "weight": 990
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-2",
+      "number": "CO-PROD-002",
+      "address": "г. Москва, ул. Производственная, д.2",
+      "invest_project": 3,
+      "weight": 622
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-3",
+      "number": "CO-PROD-003",
+      "address": "г. Москва, ул. Производственная, д.3",
+      "invest_project": 4,
+      "weight": 1321
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-4",
+      "number": "CO-PROD-004",
+      "address": "г. Москва, ул. Производственная, д.4",
+      "invest_project": 2,
+      "weight": 804
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-5",
+      "number": "CO-PROD-005",
+      "address": "г. Москва, ул. Производственная, д.5",
+      "invest_project": 4,
+      "weight": 1062
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-6",
+      "number": "CO-PROD-006",
+      "address": "г. Москва, ул. Производственная, д.6",
+      "invest_project": 5,
+      "weight": 1143
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-7",
+      "number": "CO-PROD-007",
+      "address": "г. Москва, ул. Производственная, д.7",
+      "invest_project": 2,
+      "weight": 1093
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-8",
+      "number": "CO-PROD-008",
+      "address": "г. Москва, ул. Производственная, д.8",
+      "invest_project": 4,
+      "weight": 1202
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-9",
+      "number": "CO-PROD-009",
+      "address": "г. Москва, ул. Производственная, д.9",
+      "invest_project": 4,
+      "weight": 535
+    }
+  },
+  {
+    "model": "plan.constructionobject",
+    "fields": {
+      "name": "Объект строительства PROD-10",
+      "number": "CO-PROD-010",
+      "address": "г. Москва, ул. Производственная, д.10",
+      "invest_project": 3,
+      "weight": 554
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-1",
+      "number": "CG-PROD-001"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-2",
+      "number": "CG-PROD-002"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-3",
+      "number": "CG-PROD-003"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-4",
+      "number": "CG-PROD-004"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-5",
+      "number": "CG-PROD-005"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-6",
+      "number": "CG-PROD-006"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-7",
+      "number": "CG-PROD-007"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-8",
+      "number": "CG-PROD-008"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-9",
+      "number": "CG-PROD-009"
+    }
+  },
+  {
+    "model": "plan.constructiongroup",
+    "fields": {
+      "name": "Группа конструкций PROD-10",
+      "number": "CG-PROD-010"
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-1",
+      "number": "PC-PROD-001",
+      "construction_object": 2
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-2",
+      "number": "PC-PROD-002",
+      "construction_object": 4
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-3",
+      "number": "PC-PROD-003",
+      "construction_object": 3
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-4",
+      "number": "PC-PROD-004",
+      "construction_object": 5
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-5",
+      "number": "PC-PROD-005",
+      "construction_object": 9
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-6",
+      "number": "PC-PROD-006",
+      "construction_object": 7
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-7",
+      "number": "PC-PROD-007",
+      "construction_object": 9
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-8",
+      "number": "PC-PROD-008",
+      "construction_object": 6
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-9",
+      "number": "PC-PROD-009",
+      "construction_object": 6
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-10",
+      "number": "PC-PROD-010",
+      "construction_object": 4
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-11",
+      "number": "PC-PROD-011",
+      "construction_object": 4
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-12",
+      "number": "PC-PROD-012",
+      "construction_object": 5
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-13",
+      "number": "PC-PROD-013",
+      "construction_object": 3
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-14",
+      "number": "PC-PROD-014",
+      "construction_object": 3
+    }
+  },
+  {
+    "model": "plan.projectcipher",
+    "fields": {
+      "name": "Шифр проекта PROD-15",
+      "number": "PC-PROD-015",
+      "construction_object": 4
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-1",
+      "number": "AB-PROD-001",
+      "construction_object": 6,
+      "project_cipher": 1,
+      "weight": 326
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-2",
+      "number": "AB-PROD-002",
+      "construction_object": 8,
+      "project_cipher": 3,
+      "weight": 490
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-3",
+      "number": "AB-PROD-003",
+      "construction_object": 9,
+      "project_cipher": 7,
+      "weight": 409
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-4",
+      "number": "AB-PROD-004",
+      "construction_object": 7,
+      "project_cipher": 8,
+      "weight": 271
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-5",
+      "number": "AB-PROD-005",
+      "construction_object": 2,
+      "project_cipher": 5,
+      "weight": 312
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-6",
+      "number": "AB-PROD-006",
+      "construction_object": 3,
+      "project_cipher": 11,
+      "weight": 766
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-7",
+      "number": "AB-PROD-007",
+      "construction_object": 5,
+      "project_cipher": 2,
+      "weight": 663
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-8",
+      "number": "AB-PROD-008",
+      "construction_object": 9,
+      "project_cipher": 1,
+      "weight": 494
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-9",
+      "number": "AB-PROD-009",
+      "construction_object": 6,
+      "project_cipher": 1,
+      "weight": 260
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-10",
+      "number": "AB-PROD-010",
+      "construction_object": 2,
+      "project_cipher": 4,
+      "weight": 408
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-11",
+      "number": "AB-PROD-011",
+      "construction_object": 8,
+      "project_cipher": 9,
+      "weight": 584
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-12",
+      "number": "AB-PROD-012",
+      "construction_object": 9,
+      "project_cipher": 6,
+      "weight": 522
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-13",
+      "number": "AB-PROD-013",
+      "construction_object": 5,
+      "project_cipher": 13,
+      "weight": 620
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-14",
+      "number": "AB-PROD-014",
+      "construction_object": 3,
+      "project_cipher": 7,
+      "weight": 312
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-15",
+      "number": "AB-PROD-015",
+      "construction_object": 10,
+      "project_cipher": 15,
+      "weight": 415
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-16",
+      "number": "AB-PROD-016",
+      "construction_object": 4,
+      "project_cipher": 8,
+      "weight": 610
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-17",
+      "number": "AB-PROD-017",
+      "construction_object": 3,
+      "project_cipher": 1,
+      "weight": 628
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-18",
+      "number": "AB-PROD-018",
+      "construction_object": 4,
+      "project_cipher": 3,
+      "weight": 225
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-19",
+      "number": "AB-PROD-019",
+      "construction_object": 8,
+      "project_cipher": 5,
+      "weight": 699
+    }
+  },
+  {
+    "model": "plan.assemblybatch",
+    "fields": {
+      "name": "Монтажная партия PROD-20",
+      "number": "AB-PROD-020",
+      "construction_object": 9,
+      "project_cipher": 4,
+      "weight": 434
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-1",
+      "number": "ORD-PROD-001",
+      "assembly_batch": [
+        9,
+        14
+      ],
+      "account": "Ответственный 1",
+      "start": "2025-01-04T00:00:00Z",
+      "finish": "2025-01-11T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-2",
+      "number": "ORD-PROD-002",
+      "assembly_batch": [
+        4,
+        15
+      ],
+      "account": "Ответственный 2",
+      "start": "2025-01-07T00:00:00Z",
+      "finish": "2025-01-14T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-3",
+      "number": "ORD-PROD-003",
+      "assembly_batch": [
+        2,
+        14,
+        18
+      ],
+      "account": "Ответственный 3",
+      "start": "2025-01-10T00:00:00Z",
+      "finish": "2025-01-17T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-4",
+      "number": "ORD-PROD-004",
+      "assembly_batch": [
+        2,
+        16,
+        7
+      ],
+      "account": "Ответственный 4",
+      "start": "2025-01-13T00:00:00Z",
+      "finish": "2025-01-20T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-5",
+      "number": "ORD-PROD-005",
+      "assembly_batch": [
+        20,
+        4
+      ],
+      "account": "Ответственный 5",
+      "start": "2025-01-16T00:00:00Z",
+      "finish": "2025-01-23T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-6",
+      "number": "ORD-PROD-006",
+      "assembly_batch": [
+        14,
+        8,
+        7
+      ],
+      "account": "Ответственный 6",
+      "start": "2025-01-19T00:00:00Z",
+      "finish": "2025-01-26T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-7",
+      "number": "ORD-PROD-007",
+      "assembly_batch": [
+        12,
+        10,
+        1
+      ],
+      "account": "Ответственный 7",
+      "start": "2025-01-22T00:00:00Z",
+      "finish": "2025-01-29T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-8",
+      "number": "ORD-PROD-008",
+      "assembly_batch": [
+        2
+      ],
+      "account": "Ответственный 8",
+      "start": "2025-01-25T00:00:00Z",
+      "finish": "2025-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-9",
+      "number": "ORD-PROD-009",
+      "assembly_batch": [
+        2,
+        15
+      ],
+      "account": "Ответственный 9",
+      "start": "2025-01-28T00:00:00Z",
+      "finish": "2025-02-04T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-10",
+      "number": "ORD-PROD-010",
+      "assembly_batch": [
+        14,
+        12,
+        20
+      ],
+      "account": "Ответственный 10",
+      "start": "2025-01-31T00:00:00Z",
+      "finish": "2025-02-07T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-11",
+      "number": "ORD-PROD-011",
+      "assembly_batch": [
+        9,
+        11,
+        5
+      ],
+      "account": "Ответственный 11",
+      "start": "2025-02-03T00:00:00Z",
+      "finish": "2025-02-10T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-12",
+      "number": "ORD-PROD-012",
+      "assembly_batch": [
+        5
+      ],
+      "account": "Ответственный 12",
+      "start": "2025-02-06T00:00:00Z",
+      "finish": "2025-02-13T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-13",
+      "number": "ORD-PROD-013",
+      "assembly_batch": [
+        3,
+        9,
+        6
+      ],
+      "account": "Ответственный 13",
+      "start": "2025-02-09T00:00:00Z",
+      "finish": "2025-02-16T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-14",
+      "number": "ORD-PROD-014",
+      "assembly_batch": [
+        3,
+        15
+      ],
+      "account": "Ответственный 14",
+      "start": "2025-02-12T00:00:00Z",
+      "finish": "2025-02-19T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-15",
+      "number": "ORD-PROD-015",
+      "assembly_batch": [
+        14,
+        3,
+        11
+      ],
+      "account": "Ответственный 15",
+      "start": "2025-02-15T00:00:00Z",
+      "finish": "2025-02-22T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-16",
+      "number": "ORD-PROD-016",
+      "assembly_batch": [
+        8,
+        14
+      ],
+      "account": "Ответственный 16",
+      "start": "2025-02-18T00:00:00Z",
+      "finish": "2025-02-25T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-17",
+      "number": "ORD-PROD-017",
+      "assembly_batch": [
+        9,
+        2,
+        10
+      ],
+      "account": "Ответственный 17",
+      "start": "2025-02-21T00:00:00Z",
+      "finish": "2025-02-28T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-18",
+      "number": "ORD-PROD-018",
+      "assembly_batch": [
+        8,
+        1
+      ],
+      "account": "Ответственный 18",
+      "start": "2025-02-24T00:00:00Z",
+      "finish": "2025-03-03T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-19",
+      "number": "ORD-PROD-019",
+      "assembly_batch": [
+        20
+      ],
+      "account": "Ответственный 19",
+      "start": "2025-02-27T00:00:00Z",
+      "finish": "2025-03-06T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.customerorder",
+    "fields": {
+      "name": "Заказ PROD-20",
+      "number": "ORD-PROD-020",
+      "assembly_batch": [
+        4,
+        12
+      ],
+      "account": "Ответственный 20",
+      "start": "2025-03-02T00:00:00Z",
+      "finish": "2025-03-09T00:00:00Z"
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-1",
+      "number": "ABCG-PROD-001",
+      "assembly_batch": 20,
+      "construction_group": 8,
+      "weight": 243,
+      "distributed_weight": 74
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-2",
+      "number": "ABCG-PROD-002",
+      "assembly_batch": 12,
+      "construction_group": 4,
+      "weight": 160,
+      "distributed_weight": 233
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-3",
+      "number": "ABCG-PROD-003",
+      "assembly_batch": 9,
+      "construction_group": 1,
+      "weight": 105,
+      "distributed_weight": 81
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-4",
+      "number": "ABCG-PROD-004",
+      "assembly_batch": 20,
+      "construction_group": 10,
+      "weight": 337,
+      "distributed_weight": 189
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-5",
+      "number": "ABCG-PROD-005",
+      "assembly_batch": 3,
+      "construction_group": 8,
+      "weight": 265,
+      "distributed_weight": 154
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-6",
+      "number": "ABCG-PROD-006",
+      "assembly_batch": 6,
+      "construction_group": 2,
+      "weight": 407,
+      "distributed_weight": 160
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-7",
+      "number": "ABCG-PROD-007",
+      "assembly_batch": 6,
+      "construction_group": 1,
+      "weight": 141,
+      "distributed_weight": 223
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-8",
+      "number": "ABCG-PROD-008",
+      "assembly_batch": 14,
+      "construction_group": 1,
+      "weight": 296,
+      "distributed_weight": 230
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-9",
+      "number": "ABCG-PROD-009",
+      "assembly_batch": 16,
+      "construction_group": 7,
+      "weight": 150,
+      "distributed_weight": 250
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-10",
+      "number": "ABCG-PROD-010",
+      "assembly_batch": 4,
+      "construction_group": 10,
+      "weight": 408,
+      "distributed_weight": 200
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-11",
+      "number": "ABCG-PROD-011",
+      "assembly_batch": 14,
+      "construction_group": 3,
+      "weight": 194,
+      "distributed_weight": 143
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-12",
+      "number": "ABCG-PROD-012",
+      "assembly_batch": 4,
+      "construction_group": 7,
+      "weight": 342,
+      "distributed_weight": 121
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-13",
+      "number": "ABCG-PROD-013",
+      "assembly_batch": 7,
+      "construction_group": 5,
+      "weight": 300,
+      "distributed_weight": 243
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-14",
+      "number": "ABCG-PROD-014",
+      "assembly_batch": 15,
+      "construction_group": 1,
+      "weight": 354,
+      "distributed_weight": 133
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-15",
+      "number": "ABCG-PROD-015",
+      "assembly_batch": 13,
+      "construction_group": 10,
+      "weight": 312,
+      "distributed_weight": 215
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-16",
+      "number": "ABCG-PROD-016",
+      "assembly_batch": 10,
+      "construction_group": 6,
+      "weight": 342,
+      "distributed_weight": 240
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-17",
+      "number": "ABCG-PROD-017",
+      "assembly_batch": 20,
+      "construction_group": 5,
+      "weight": 190,
+      "distributed_weight": 86
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-18",
+      "number": "ABCG-PROD-018",
+      "assembly_batch": 16,
+      "construction_group": 6,
+      "weight": 400,
+      "distributed_weight": 191
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-19",
+      "number": "ABCG-PROD-019",
+      "assembly_batch": 10,
+      "construction_group": 10,
+      "weight": 474,
+      "distributed_weight": 103
+    }
+  },
+  {
+    "model": "plan.assemblybatchconstructiongroup",
+    "fields": {
+      "name": "АБГ PROD-20",
+      "number": "ABCG-PROD-020",
+      "assembly_batch": 5,
+      "construction_group": 2,
+      "weight": 380,
+      "distributed_weight": 72
+    }
+  }
+]
