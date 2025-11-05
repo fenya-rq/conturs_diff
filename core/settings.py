@@ -17,8 +17,8 @@ env = environ.Env(
     PGUSER=(str, 'postgres'),
     PGDATABASE=(str, 'postgres'),
     POSTGRES_PASSWORD=(str, 'postgres'),
-    PG_HOST=(str, 'localhost'),
-    PG_PORT=(int, 5432),
+    PGHOST=(str, 'localhost'),
+    PGPORT=(int, 5432),
 )
 
 environ.Env.read_env(ENV_PATH)
@@ -120,3 +120,5 @@ STATIC_ROOT = BASE_DIR / 'static'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+print('=== Development environment initialized' if DEBUG else '=== Production environment initialized')
