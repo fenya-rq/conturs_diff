@@ -17,8 +17,8 @@ env = environ.Env(
     PGUSER=(str, 'postgres'),
     PGDATABASE=(str, 'postgres'),
     POSTGRES_PASSWORD=(str, 'postgres'),
-    PG_HOST=(str, 'localhost'),
-    PG_PORT=(int, 5432),
+    PGHOST=(str, 'localhost'),
+    PGPORT=(int, 5432),
 )
 
 environ.Env.read_env(ENV_PATH)
